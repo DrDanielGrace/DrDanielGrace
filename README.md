@@ -1,5 +1,7 @@
 # Daniel Ayobamidele Grace
 
+![OSS Club · Winter ’27](./oss-club-light.svg)
+
 **Flight Software & Aerospace Systems | C, C++, Python, QNX 8.0**
 
 Lagos, Nigeria · [aerospace.creativegrace.tech](https://aerospace.creativegrace.tech)
